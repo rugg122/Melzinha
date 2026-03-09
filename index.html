@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌸 Feliz Dia da Mulher, Meu Amor 🌸</title>
+
+    <script src="./assets/jquery-3.6.0.min.js"></script>
+
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="./assets/estilo.css">
+
+    <link rel="preload" as="image" href="./imagens/fundo2.gif">
+    <link rel="preload" as="image" href="./imagens/fundo3.gif">
+    <link rel="preload" as="image" href="./imagens/fundo4.jpg">
+    <link rel="preload" as="image" href="./imagens/fundo7.gif">
+    <link rel="preload" as="image" href="./imagens/fundo9.gif">
+    <audio controls preload="auto">
+        <source src="assets/musica.mp3" type="audio/mpeg">
+        Your browser does not support the audio tag.
+      </audio> 
+
+</head>
+
+<body class="fundo1">
+
+    <div class="pop-up">
+        <h1 class="text-muted">Título teste</h1>
+        <div>Descriçao teste</div>
+        <section class="text-center">
+            <button class="btn-azul" onclick="mostraPopUp(false)">Fechar</button>
+        </section>
+    </div>
+
+    <div class="container d-flex justify-content-center">
+
+        <div id="tela1" class="tela tela-centro visivel">
+            <h1 class="text-muted">🌸 8 de Março 🌸</h1>
+            <p>Preparei algo especial para você, Meu Amor.</p>
+            <p><small class="text-muted">Pode abrir o coração e entrar.</small></p>
+            <button class="mudaTela btn-rosa">Entrar ❤️</button>
+
+        </div>
+
+        <div id="tela2" class="tela" fundo="fundo1">
+            <p class="text-muted"><small>Antes de começar, só uma pergunta:</small>
+                <br>
+                <strong>Você reconhece essa pessoa?</strong>
+            </p>
+            <img src="./imagens/tela3.png" class="custom" width="150" alt="">
+            <br>
+
+            <button class="mudaTela btn-rosa btn-block mt-5" animacao="null" tempoAnimacao="500">Sim, sou eu! 🌸</button>
+            <br>
+            <button class="btn-vermelho btn-block"
+                onclick="alert('Esse presente foi feito com carinho para alguém muito especial. Não é para você, desculpe!');window.location.href='https://www.dicio.com.br/trouxa/'; ">Não sou eu</button>
+
+        </div>
+
+        <div id="tela3" class="tela">
+            <h2>Só um segundo... 🌸</h2>
+
+            <img src="./imagens/tela4.jpg" class="custom mb-4" width="150" alt="">
+
+            <p>Esse presente foi feito especialmente para a <strong>Melissa</strong>. É você?
+                <br><small class="text-muted" style="font-weight: 700;">A Melissa de verdade mesmo</small>
+            </p>
+
+            <button class="mudaTela btn-rosa">Sim, sou eu ❤️</button>
+            <button class="mudaTela btn-vermelho btn-block"
+                onclick="alert('Esse presente foi feito com muito carinho para alguém muito especial. Por favor, respeite e não continue. 💕');">Não,
+                sou uma amiga ou conhecido da Melissa que está acessando esse site sem permissão, mesmo sabendo que
+                esse presente é exclusivo para ela. Esse botão existe pra mim.</button>
+        </div>
+
+        <div id="tela4" class="tela">
+            <p>🎵 Para que essa experiência seja completa, coloca a música de fundo para tocar.</p>
+            <hr>
+            <p><small>Ela foi escolhida especialmente para esse momento. Quando estiver ouvindo, clique para continuar.</small></p>
+            <button class="mudaTela btn-rosa">Estou ouvindo 🌸</button>
+        </div>
+
+        <div id="tela5" class="invisivel letra2 temporizado tela-centro" fundo="fundo2" style="color: #FFF;"
+            tempo="3000">
+            <div tempo="3000">
+                <p>Hoje é 8 de março.</p>
+            </div>
+            <div tempo="3000">
+                <p>Dia Internacional da Mulher.</p>
+            </div>
+            <div tempo="4000" final="true">
+                <p>E eu quero que você saiba o quanto você é especial para mim. 🌸</p>
+            </div>
+        </div>
+
+        <div id="tela6" class="invisivel temporizado letra2 tela-centro" fundo="fundo3" style="color: #FFF;"
+            tempo="3000">
+            <div tempo="3000">
+                <p>Afinal de contas, mulheres incríveis merecem ser celebradas...</p>
+            </div>
+            <div tempo="2500">
+                <p>não só hoje...</p>
+            </div>
+            <div tempo="2500">
+                <p>mas todos os dias.</p>
+            </div>
+            <div tempo="4000">
+                <p>E você, minha princesa, é uma delas.</p>
+            </div>
+            <div tempo="4000" final="true">
+                <p>Deixa eu te mostrar o porquê. 💕</p>
+            </div>
+        </div>
+
+        <div id="tela7" class="tela-centro tela" fundo="fundo4" tempo="6000">
+
+            <p>Fiz esse presente com muito carinho, do jeito que você merece.</p>
+            <p><small class="text-muted">Continue para ver o que você significa para mim. 🌸</small></p>
+
+            <button class="mudaTela btn-rosa">Continuar ❤️</button>
+
+        </div>
+
+        <div id="tela8" class="tela">
+
+            <div class="text-start">
+                <div class="text-center">
+                    <h2 class="letra-vermelha">🌸 Sua Força</h2>
+                    <p class="letra2" style="font-size: 0.8em;"><strong>Tem mulheres que inspiram só de existir.</strong></p>
+                </div>
+                <hr>
+                <p><strong class="letra-vermelha">Você é uma delas.</strong> Tem uma força que talvez você mesma não perceba, mas que eu vejo claramente.</p>
+                <p>A forma como você enfrenta os dias, como você se importa com as pessoas ao seu redor, como você sorri mesmo quando está cansada...</p>
+                <p><strong class="letra-vermelha">Isso não é pouca coisa.</strong> Isso é algo raro e bonito demais.</p>
+                <p><strong class="letra-vermelha">Feliz Dia da Mulher, meu amor.</strong> Você merece ser celebrada hoje e todos os dias. 🌸❤️</p>
+
+            </div>
+
+            <button class="mudaTela btn-rosa mt-3">Continuar</button>
+
+        </div>
+
+        <div id="tela9" class="tela">
+
+            <div class="text-start">
+                <div class="text-center">
+                    <h2 class="letra-vermelha">💕 O que você desperta em mim</h2>
+                    <img src="./imagens/tela9-1.png" alt="">
+                    <p class="letra2" style="font-size: 0.8em;"><strong>Essa é minha foto favorita sua.</strong></p>
+                </div>
+                <hr>
+                <p><span class="letra2 letra-vermelha" style="font-size: 1em;">Você tem um jeito de ser que me desarmou completamente.</span></p>
+                <p>Não é só a beleza, que é inegável. É a forma como você fala, como você ri, como você olha para as coisas ao redor.</p>
+                <p><strong class="letra-vermelha">Me pego pensando em você</strong> em momentos aleatórios do dia, e isso não é algo que acontece comigo com facilidade.</p>
+                <p>Você tem algo especial, minha flor. Algo que faz tudo parecer mais leve quando você está por perto. 🧡</p>
+            </div>
+
+            <button class="mudaTela btn-rosa mt-3">Continuar</button>
+
+        </div>
+
+        <div id="tela10" class="tela">
+
+            <div class="text-left">
+                <div class="text-center">
+                    <h2 class="letra-vermelha">3. O que você mudou em mim</h2>
+                    <img src="./imagens/tela10.png" alt="">
+                    <p class="letra2" style="font-size: 0.8em;"><strong>Essa foto... foi nesse dia que pensei "E se eu e
+                            ela fossemos namorados um dia?"</strong></p>
+                </div>
+                <hr>
+                <p class="letra-vermelha"><strong>O que isso tem a ver, você se perguntaria?</strong></p>
+                <hr>
+                <p>Para mim, estava fora de cogitação esse pensamento há muito tempo.</p>
+                <p class="letra-vermelha"><strong>Pelo menos antes de você.</strong></p>
+                <hr>
+                <p><strong class="letra-vermelha">Você</strong> quem me fez querer voltar para esse pensamento, esse
+                    pensamento de compartilhar algo com alguém.</p>
+                <p><strong class="letra-vermelha">Você</strong> quem me fez querer voltar a acreditar que poderia dar
+                    certo.</p>
+                <hr>
+                <p>As vezes me pego pensando no que teria acontecido se eu não tivesse você.</p>
+                <p>Estaria talvez apenas saindo por aí, vivendo sem rumo, ou em casa com uma vida monótona e solitária.
+                    Ou quem sabe procurando conexões vazias no Tinder para preencher um vazio com outras pessoas
+                    igualmente vazias.
+                </p>
+                <h3 class="letra-vermelha mt-5 mb-5">A questão é , você me faz TÃO bem.</h3>
+
+            </div>
+
+            <button class="mudaTela btn-rosa">Continuar</button>
+
+        </div>
+
+        <div id="tela11" class="tela">
+            <h2 class="letra-vermelha">Essa foi nossa primeira conversa 💬</h2>
+            <p>O dia em que tudo começou — e eu ainda não sabia o quanto você iria significar para mim.</p>
+
+            <img src="./imagens/tela12.png" alt="">
+
+            <button class="mudaTela btn-rosa mt-3">Continuar</button>
+        </div>
+
+        <div id="tela12" class="invisivel temporizado letra2 tela-centro" fundo="fundo5" style="color: #FFF;"
+            tempo="2000">
+            <div tempo="3000">
+                <p>E só de pensar...</p>
+            </div>
+            <div tempo="3000">
+                <p>em como você chegou na minha vida...</p>
+            </div>
+            <div tempo="3500">
+                <p>tão naturalmente...</p>
+            </div>
+            <div tempo="3500">
+                <p>tão sem avisar...</p>
+            </div>
+            <div tempo="4000">
+                <p>e fez tudo parecer mais bonito.</p>
+            </div>
+            <div tempo="4000">
+                <p>Você tem esse poder, minha linda.</p>
+            </div>
+            <div tempo="4000">
+                <p>De iluminar os lugares por onde passa.</p>
+            </div>
+            <div tempo="3500" final="true">
+                <p>E eu me sinto sortudo por estar nesse caminho. ❤️</p>
+            </div>
+        </div>
+
+        <div id="tela13" class="invisivel temporizado letra2 tela-centro" fundo="fundo10" style="color: #CCC;"
+            tempo="2500">
+            <div tempo="2000">
+                <p>Mas antes de terminar...</p>
+            </div>
+            <div tempo="3500">
+                <p>eu tenho algo importante para te dizer.</p>
+            </div>
+            <div tempo="3500">
+                <p>Algo que sinto há um tempo...</p>
+            </div>
+            <div tempo="4000" final="true">
+                <p>e que hoje, nesse dia tão especial, não poderia deixar de dizer. 🌸</p>
+            </div>
+        </div>
+
+        <div id="tela14" class="tela tela-centro" fundo="fundo10">
+            <h2 class="text-muted">Você está pronta para ouvir? 🌸</h2>
+            <p>Quando estiver pronta, é só apertar o botão.</p>
+
+            <button class="mudaTela btn-rosa">Estou pronta ❤️</button>
+        </div>
+
+        <div id="tela15" class="invisivel temporizado letra2 tela-centro" fundo="fundo10" style="color: #DDD;" tempo="1500">
+            <div tempo="2500">
+                <p>Meu amor...</p>
+            </div>
+            <div tempo="3000">
+                <p>eu poderia escrever mil páginas sobre você</p>
+            </div>
+            <div tempo="3500">
+                <p>e ainda assim sentiria que faltou dizer.</p>
+            </div>
+            <div tempo="4000">
+                <p>Mas existe uma coisa que precisa ser dita.</p>
+            </div>
+            <div tempo="7000" final="true">
+                <p>Você toparia me deixar fazer parte da sua história? 💕</p>
+            </div>
+        </div>
+
+        <div id="tela16" class="invisivel temporizado letra2 tela-centro" fundo="fundo10" style="color: #DDD;" tempo="1500">
+            <div tempo="3000">
+                <p>Não prometo perfeição.</p>
+            </div>
+            <div tempo="3500">
+                <p>Mas prometo estar presente.</p>
+            </div>
+            <div tempo="3500">
+                <p>Prometo te fazer sorrir.</p>
+            </div>
+            <div tempo="8000" final="true">
+                <p>Prometo te tratar como a mulher incrível que você é. 🌸</p>
+            </div>
+        </div>
+
+        <div id="tela17" class="tela tela-centro" fundo="fundo10">
+            <h2 class="text-muted mb-3 mt-2">E aí, minha princesa? 🌸</h2>
+            <p style="color:#aaa; font-size:0.85em;">O que você acha de escrever essa história comigo?</p>
+            <button class="mudaTela btn-block btn-rosa mt-3">Sim, quero isso ❤️</button>
+            <br>
+            <button class="btn-block btn-vermelho" onclick="alert('Tudo bem. Mas saiba que esse sentimento é real, e eu vou continuar aqui. 🌸');">Preciso de um tempo...</button>
+        </div>
+
+        <div id="tela18" class="invisivel temporizado letra2 tela-centro" fundo="fundo6" style="color: #FFF;"
+            tempo="1500">
+            <div tempo="999999" class="text-center">
+                <p class="mb-0" style="line-height: 2em;">
+                    🌸 <strong>Feliz Dia da Mulher, meu amor.</strong> 🌸
+                    <br><br>
+                    Você é o tipo de pessoa que a gente não esquece.<br>
+                    Que deixa marca. Que transforma.<br>
+                    Que faz a vida valer mais a pena só de estar nela.
+                    <br><br>
+                    Que hoje seja só o começo de tudo que você merece —<br>
+                    amor, leveza, alegria e alguém que te escolha todos os dias.
+                    <br><br>
+                    <em>Eu me ofereço para esse papel. Com muito orgulho. ❤️</em>
+                </p>
+                <div class="text-center mt-5">
+                    <span style="font-size:0.4em; color: #EEE; letter-spacing: 3px;">🌸 &nbsp; com carinho &nbsp; 🌸</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+
+
+    <!--<script src="assets/js/bootstrap.min.js"></script>-->
+
+    <script src="assets/script.js"></script>
+    <!--<script src="assets/all.min.js"></script>-->
+
+</body>
+
+</html>
+
